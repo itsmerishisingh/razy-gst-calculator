@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAZY GST Calculator</title><meta name="description" content="GST calculator for India with CGST, SGST and IGST split for inclusive and exclusive amounts.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><h1>GST <em>Calculator</em></h1><p class="sub">For Indian shops, freelancers and small businesses. Add GST to a price, or pull the GST out of a total — with the CGST / SGST or IGST split shown clearly.</p></header>
+<main>
+<section class="card"><h2>Calculate</h2>
+<label for="amount">Amount (₹)</label><input id="amount" type="number" min="0" step="0.01" value="1000">
+<label>GST slab</label><div class="seg" id="slabs"></div>
+<label for="rate">Or custom rate (%)</label><input id="rate" type="number" min="0" max="100" step="0.01" value="18">
+<label>Amount is</label><div class="seg" id="mode"><button type="button" data-v="exclusive" class="on">Before GST (add)</button><button type="button" data-v="inclusive">Including GST (extract)</button></div>
+<label>Supply type</label><div class="seg" id="supply"><button type="button" data-v="intra" class="on">Same state (CGST+SGST)</button><button type="button" data-v="inter">Other state (IGST)</button></div>
+<div class="actions"><button id="copy" type="button">Copy summary</button></div><p class="muted" id="status" role="status"></p></section>
+<section class="card"><h2>Breakdown</h2><div id="out"></div>
+<p class="muted">Guidance only — confirm the correct GST slab for your goods or services with a tax professional before invoicing.</p></section>
+</main><footer>Built by Rishi Singh, building <strong>RAZY</strong> · <a href="https://www.razy.dpdns.org">www.razy.dpdns.org</a></footer>
+<script src="src/logic.js"></script><script src="src/app.js"></script></body></html>
